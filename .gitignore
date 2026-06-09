@@ -14,8 +14,3 @@ obj/
 ## OS
 Thumbs.db
 .DS_Store
-
-## Local secrets (use appsettings.example.json as template)
-appsettings.json
-appsettings.*.json
-!appsettings.example.json

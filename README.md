@@ -10,13 +10,7 @@ CLI tool that scans a code repository and generates AI-powered HTML documentatio
    dotnet restore
    ```
 
-2. Copy the example config and add your API keys:
-
-   ```bash
-   cp appsettings.example.json appsettings.json
-   ```
-
-   Or on Windows: `copy appsettings.example.json appsettings.json`
+2. Add your API keys to `appsettings.json` (blank template is in the repo; local edits are not committed).
 
 3. Run:
 
@@ -24,4 +18,4 @@ CLI tool that scans a code repository and generates AI-powered HTML documentatio
    dotnet run -- <repo-path> [provider] [model-id]
    ```
 
-   Providers: `openai`, `anthropic`, `gemini`. API keys live in `appsettings.json` (not committed).
+   Providers: `openai`, `anthropic`, `gemini`.
