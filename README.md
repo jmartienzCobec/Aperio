@@ -10,7 +10,19 @@ CLI tool that scans a code repository and generates AI-powered HTML documentatio
    dotnet restore
    ```
 
-2. Add your API keys to `appsettings.json` (blank template is in the repo; local edits are not committed).
+2. Create `appsettings.json` in the project root (if missing after clone) and add your API keys:
+
+   ```json
+   {
+     "Ai": {
+       "OpenAi": { "ApiKey": "" },
+       "Anthropic": { "ApiKey": "" },
+       "Gemini": { "ApiKey": "" }
+     }
+   }
+   ```
+
+   A blank `appsettings.json` was committed to the repo for reference; local edits with real keys are gitignored and will not be pushed.
 
 3. Run:
 

@@ -14,3 +14,6 @@ obj/
 ## OS
 Thumbs.db
 .DS_Store
+
+## Local API keys (blank appsettings.json is in repo history; do not commit filled-in keys)
+appsettings.json
